@@ -1,0 +1,8 @@
+node_modules
+.next
+.agentloop
+dist
+out
+*.log
+pnpm-debug.log*
+*.tsbuildinfo

@@ -1,0 +1,33 @@
+{
+  "name": "agent-loop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "agent-loop": "dist/cli/index.js"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "pnpm cli:build && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "cli:build": "tsc -p tsconfig.cli.json && tsc-alias -p tsconfig.cli.json --resolve-full-paths",
+    "cli:dev": "node --import tsx cli/index.ts",
+    "test": "node --import tsx --test tests/**/*.test.ts"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "next": "^15.4.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "tsc-alias": "^1.8.16",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}
